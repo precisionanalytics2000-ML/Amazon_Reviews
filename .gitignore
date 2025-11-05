@@ -1,0 +1,21 @@
+﻿# === DATA (never track) ===
+*.zip
+*.csv
+*.sqlite
+Reviews.csv/
+database.sqlite/
+
+# === GENERATED OUTPUTS (except figures) ===
+excel_files/
+*.xlsx
+
+# === JUPYTER / TEMP ===
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# === OS / IDE junk ===
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
